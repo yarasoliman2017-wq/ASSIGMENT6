@@ -1,0 +1,608 @@
+body{
+    padding: 0;
+    margin: 0;
+    font-family: "Chakra Petch", sans-serif;
+    color: white;
+    
+}
+body::selection{
+    background-color: rgb(203, 254, 28);
+    color: black;
+}
+.navbar{
+    z-index:999;
+}
+
+.top-nav{
+    color: rgb(179,255,0);
+    font-weight:700;
+}
+
+.nav-link{
+    color:white;
+}
+
+.nav-link:hover,
+.nav-link.active{
+    color: rgb(203,254,28) !important;
+}
+
+.bttn{
+    background-color: rgb(203,254,28);
+    color:black;
+}
+
+.icon-hover:hover{
+    color: rgb(203,254,28);
+}
+/* ******* */
+.level1{
+     background-image:
+    linear-gradient(rgba(0, 0, 0, 0.751), rgba(0, 0, 0, 0.751)),
+    url("./img/hero-bg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    min-height: 100vh;
+    padding: 120px 3px;
+}
+.game{
+      margin: 25px;
+}
+h1{
+     font-size: 60px;
+      font-family: "Days One", sans-serif;
+      font-style: italic;
+      font-weight: 900;
+      line-height: 1;
+}
+.right-side{
+      /* width: 50%; */
+      font-size: 60px;
+      font-family: "Days One", sans-serif;
+      font-style: italic;
+      font-weight: 900;
+}
+
+.paragraph{
+color: rgb(190, 186, 186);
+    font-size: 14px;
+    line-height: 1.2;
+}
+
+.btn{
+    font-size: 16px;
+    font-weight: 700;
+}
+.bttn2{
+    border: 2px solid rgb(203, 254, 28);
+    background-color:rgba(0, 0, 0, 0.057) ;
+    color: rgb(203, 254, 28);
+    
+    
+}
+.bttn2:hover{
+    background-color: rgb(203, 254, 28);
+    color: black;
+}
+/* Button Effect */
+.btn-shine {
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-shine::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 0.4) 50%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  transform: skewX(-25deg);
+  transition: left 0.6s ease-in-out;
+}
+
+.btn-shine:hover::after {
+  left: 150%;
+  transition: left 0.6s ease-in-out;
+}
+.img-left{
+    background: linear-gradient(
+        90deg,
+        rgb(203, 254, 28),
+        rgb(28, 254, 201)
+    );
+}
+.img-left img{
+    height: 400px;
+    width: 100%;
+}
+.min-box{
+    left: -25px;
+    bottom: -25px;
+    top: auto;
+font-size: 12px;
+    background-color: rgb(10, 12, 22);
+
+    padding: 10px !important;
+
+    border:  1px solid rgb(106, 177, 249);
+}
+.trophy-icon{
+    font-size: 28px;
+    color: rgb(203, 254, 28);
+}
+/* ******** */
+
+.left-line{
+    width:70px;
+    height:2px;
+
+    background:linear-gradient(
+        to left ,
+        rgb(203,254,28),
+        transparent
+    );
+}
+
+.right-line{
+    width:70px;
+    height:2px;
+
+    background:linear-gradient(
+        to right ,
+        rgb(203,254,28),
+        transparent
+    );
+}
+.our-games{
+    color: rgb(203, 254, 28);
+}
+.badge{
+    background-color: rgba(0, 0, 0, 0.363);
+}
+.icon-badge{
+    color: rgb(203, 254, 28);
+}
+.latest-games{
+    font-family: "Days One", sans-serif;
+    font-style: italic;
+     font-size: 48px;
+    font-weight: 700;
+   
+}
+.game-card{
+    cursor:pointer;
+    
+}
+
+.game-img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+
+    transition:0.5s;
+}
+.overlay{
+    inset:0;
+
+    opacity:0;
+
+    transition:.5s;
+
+    background:
+    linear-gradient(
+        to bottom,
+        rgba(203,254,28,.65),
+        transparent 35%
+    ),
+
+    linear-gradient(
+        to top,
+        rgba(203, 254, 28, 0.65),
+        transparent 35%
+    );
+}
+.top-info{
+    transform:translateY(-60px);
+    transition:.5s;
+}
+.bottom-info{
+    transform:translateY(60px);
+    transition:.5s;
+}
+.game-card:hover .overlay{
+    opacity:1;
+    border: 2px solid rgb(203, 254, 28);
+    
+}
+
+.game-card:hover .top-info{
+    transform:translateY(0);
+}
+
+.game-card:hover .bottom-info{
+    transform:translateY(0);
+}
+
+.game-card:hover .game-img{
+    transform:scale(1.08);
+}
+.title{
+    color: rgb(203, 254, 28);
+}
+.card-custom{
+    height:280px;
+    border:1px solid #1a2740;
+    transition:.4s;
+}
+
+.card-custom:hover{
+    border-color:#d9ff00;
+}
+
+.icon-box{
+    width:65px;
+    height:65px;
+    font-size: 20px;
+    background:#1a2740;
+    color:#d9ff00;
+    transition:.4s;
+}
+
+.card-custom:hover .icon-box{
+    background:#d9ff00;
+    color:#000;
+}
+
+.triangle{
+   width:25px;
+    height:25px;
+    background:#d9ff00;
+    transition:.4s;
+}
+
+.top{
+    clip-path:polygon(0 0,100% 0,0 100%);
+    top:-25px;
+    left:-25px;
+}
+
+.bottom{
+    clip-path:polygon(100% 100%,0 100%,100% 0);
+    right:-25px;
+    bottom:-25px;
+}
+
+.card-custom:hover .top{
+    top:15px;
+    left:15px;
+}
+
+.card-custom:hover .bottom{
+    right:15px;
+    bottom:15px;
+}
+.game-crd{
+    height: 280px;
+}
+
+.logos-section{
+    position: relative;
+}
+
+/* الخط */
+
+.glow-line{
+    width: 60%;
+    height: 3px;
+    background: #d9ff00;
+     background:linear-gradient(
+      90deg,
+      
+      rgba(217,255,0,.3) 20%,
+      #d9ff00 50%,
+      rgba(217,255,0,.3) 80%,
+      transparent 100%
+    );
+}
+
+/* الشادو الكبير */
+
+.logos-section::before{
+    content: "";
+
+    position: absolute;
+
+    width: 700px;
+    height: 180px;
+
+    left: 50%;
+    top: 45%;
+
+    transform: translateX(-50%);
+
+    background: rgba(217, 255, 0, 0.621);
+
+    filter: blur(100px);
+
+    pointer-events: none;
+}
+
+/* الماركي */
+
+.marquee{
+    overflow: hidden;
+}
+
+.marquee-content{
+
+    display: flex;
+    gap: 20px;
+
+    width: max-content;
+
+    animation: scroll-left 25s linear infinite;
+}
+
+.reverse .marquee-content{
+    animation: scroll-right 25s linear infinite;
+}
+
+/* الصور */
+
+.marquee-content img{
+
+    width: 120px;
+    height: 120px;
+
+    border-radius: 15px;
+
+    object-fit: cover;
+
+    flex-shrink: 0;
+}
+
+/* الحركة */
+
+@keyframes scroll-left{
+
+    from{
+        transform: translateX(0);
+    }
+
+    to{
+        transform: translateX(-50%);
+    }
+}
+
+@keyframes scroll-right{
+
+    from{
+        transform: translateX(-50%);
+    }
+
+    to{
+        transform: translateX(0);
+    }
+}
+.game-overlay{
+    height: 350px;
+    cursor: pointer;
+   
+}
+
+/* الصورة أبيض وأسود */
+
+.team-img{
+    filter: grayscale(100%);
+    transition: .6s;
+}
+
+/* الطبقة السودا */
+
+.game-overlay{
+   
+    inset:0;
+
+    background: linear-gradient(
+        to top,
+        rgba(0,0,0,.95),
+        rgba(0,0,0,.3),
+        transparent
+    );
+
+ 
+
+    transition:.6s;
+}
+
+/* المحتوى */
+.card-bp{
+    inset: 0;
+    z-index: 2;
+}
+.card-content{
+    /* background-color: #4b5c7a; */
+    z-index:2;
+}
+.info{
+    color:#b5b5b5;
+    margin:0;
+}
+
+/* الكلام اللي على الجنب */
+
+.vertical-text{
+
+    position:absolute;
+
+    right:15px;
+    bottom:30px;
+
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+
+    transition:.6s;
+}
+
+/* Hover */
+
+.game-overlay:hover .team-img{
+    filter: grayscale(0%);
+}
+
+.game-overlay:hover .game-overlay{
+    transform: translateY(-90%);
+}
+
+.game-overlay:hover .vertical-text{
+    color:#d9ff00;
+}
+.game-overlay:hover .role{
+    color:#d9ff00;
+}
+.us{
+    background-color: #162137;
+}
+
+.contact-section{
+    background: #050b18;
+}
+
+.contact-card,
+.contact-form{
+    background-color: #24324c;
+    border-radius: 25px;
+}
+
+.contact-card{
+    min-height: 130px;
+    gap: 25px;
+}
+
+.contact-icon{
+    width: 75px;
+    height: 75px;
+    background-color: #d7ff19;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.contact-icon i{
+    color: black;
+    font-size: 28px;
+}
+
+.custom-input{
+    background-color: #39445b;
+    border: 1px solid #4b5670;
+    color: white;
+}
+
+.custom-input:focus{
+    background-color: #39445b;
+    color: white;
+    border-color: #d7ff19;
+    box-shadow: none;
+}
+
+.custom-input::placeholder{
+    color: #b7becb;
+}
+
+.contact-btn{
+    background-color: #d7ff19;
+    font-weight: 700;
+}
+
+.contact-btn:hover{
+    background-color: #c5eb14;
+}
+/*  */
+.community-card{
+    background: linear-gradient(90deg,#d7ff19,#31d96c);
+    border-radius: 24px;
+    color: #000;
+}
+
+.social-icon{
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    background: #000;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-decoration: none;
+    color: #d7ff19;
+    font-size: 1.5rem;
+
+    transition: .3s;
+}
+
+.social-icon:hover{
+    transform: translateY(-5px);
+}
+
+.send-btn{
+    background: #b8dd15;
+    color: #000;
+    border-radius: 14px;
+}
+
+.send-btn:hover{
+    background: #d7ff19;
+}
+
+.stats-number{
+    color: #d7ff19;
+}
+
+.custom-check{
+    width: 25px;
+    height: 25px;
+}
+
+
+.text-lime{
+    color:#d7ff19;
+}
+
+.footer-link{
+    color:#8b93a7;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.footer-link:hover{
+    color:#d7ff19;
+}
+
+.footer-icon{
+    color:#8b93a7;
+    font-size:1.5rem;
+    transition:.3s;
+}
+
+.footer-icon:hover{
+    color:#d7ff19;
+}
+
+.footer-logo{
+    color:#d7ff19;
+    font-size:2rem;
+}
